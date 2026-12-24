@@ -1,25 +1,25 @@
 class Glimmervoid < Formula
   desc "Supervise terminal coding agents on a shared whiteboard"
   homepage "https://glimmervoid.dev"
-  version "0.75.0"
+  version "0.75.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/johncwaters/glimmervoid/releases/download/v0.75.0/glimmervoid-aarch64-apple-darwin.tar.gz"
-      sha256 "bd03000ee8986c2401006ae1227e2893fca9bfd00e668c00d9a834dbdfdc86e8"
+      url "https://github.com/johncwaters/glimmervoid/releases/download/v0.75.1/glimmervoid-aarch64-apple-darwin.tar.gz"
+      sha256 "441bb9c6748f2f0c18356adbb6116193efa85689869c52aa852a85699c806e53"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/johncwaters/glimmervoid/releases/download/v0.75.0/glimmervoid-x86_64-apple-darwin.tar.gz"
-      sha256 "d591f55d03c3f4a42c41cb93eadfb8b16fba59d1d6088e14a0faec1d8c897f69"
+      url "https://github.com/johncwaters/glimmervoid/releases/download/v0.75.1/glimmervoid-x86_64-apple-darwin.tar.gz"
+      sha256 "07689180106ae755f97578f05523567b7084bbec86de0e956477ce43d5d57b14"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/johncwaters/glimmervoid/releases/download/v0.75.0/glimmervoid-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "660c6c563e5779c34b8a84c0dd9affb39d689c8dacb533518b7a8fc9621a2f89"
+      url "https://github.com/johncwaters/glimmervoid/releases/download/v0.75.1/glimmervoid-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "deddfeabc1adb3227710f181b554eda94e5749198bc2144bc59b947882b8bef7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/johncwaters/glimmervoid/releases/download/v0.75.0/glimmervoid-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4ae9ba48da73ae08dc11dfe2cfa4049de7d58b06e1181a139cc12db24b9becfc"
+      url "https://github.com/johncwaters/glimmervoid/releases/download/v0.75.1/glimmervoid-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "997fdc51381fd5a6d2cbf292812977bd2afb8e4c5ebbea449c98b29f59625fab"
     end
   end
   license "MIT"
